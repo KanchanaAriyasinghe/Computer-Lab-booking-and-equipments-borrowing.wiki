@@ -1,6 +1,6 @@
-# **Project Scope**
+## **Project Scope**
 
-## Lab Booking Management
+### Lab Booking Management
 * Allow users to view and book available computer labs in real-time.
 * Support recurring bookings for classes or events (e.g., weekly reservations).
 * Enable cancellation/modification of bookings by users (within defined rules).
