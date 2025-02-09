@@ -1,3 +1,5 @@
+# **Computer Lab booking and equipments borrowing**
+
 ## **Project Scope**
 
 ### Lab Booking Management
@@ -5,7 +7,7 @@
 * Support recurring bookings for classes or events (e.g., weekly reservations).
 * Enable cancellation/modification of bookings by users (within defined rules).
 
-## Equipment Borrowing
+### Equipment Borrowing
 * Provide a catalog of borrowable equipment (e.g., laptops, projectors, cables).
 * Track equipment availability, check-out/return dates, and overdue items.
 * Automate reminders for pending returns.
@@ -25,11 +27,11 @@
 * Manage lab schedules, equipment inventory, and user accounts.
 * Configure rules (e.g., max booking duration, borrowing limits).
  
-# **Project Vision**
+## **Project Vision**
  
 Our project aims to revolutionize computer lab and equipment management in educational institutions through an automated, user-friendly system. It will eliminate manual processes, reduce administrative tasks, and ensure efficient resource utilization for students, faculty, and staff. The system will seamlessly integrate with existing faculty systems, enabling synchronized access to user information, academic calendars, and resource availability for streamlined operations and enhanced decision-making.
  
-# **Tech Stack**
+## **Tech Stack**
 * Operating Systems: Windows
 * System design: figma
 * Frontend: React JS
