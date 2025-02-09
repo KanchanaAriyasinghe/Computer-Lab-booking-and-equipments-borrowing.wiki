@@ -1,4 +1,4 @@
-#** Project Scope**
+# **Project Scope**
 
 ## Lab Booking Management
 * Allow users to view and book available computer labs in real-time.
