@@ -34,11 +34,11 @@ Our project aims to revolutionize computer lab and equipment management in educa
 ## **Tech Stack**
 * Operating Systems: Windows
 * System design: figma
-* Frontend: React JS
-* Backend: Java Spring Boot (microservices architecture)
-* Database: MySQL
+* Frontend: React js
+* Backend: Node.js with Express.js 
+* Database: MongoDB - Atlas
 * Authentication: Microsoft Entra ID (formerly Azure Active Directory)
-* IDE: Visual Studio Code (Frontend), IntelliJ IDEA (Backend)
+* IDE: Visual Studio Code (Frontend), Visual Studio Code (Backend)
 * Version Control: Git
 * CI/CD: GitHub Actions
 * Deployment: Azure Cloud
